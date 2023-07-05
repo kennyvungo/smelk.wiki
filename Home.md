@@ -1,5 +1,5 @@
 Smelk
-[Live Link]()
+[Live Link](https://smelk.onrender.com/)
 [Sample State] ()
 
 Planning events with friends can be a tedious, inconvenient process. In a day and age full of busy schedules and calendars, its ridiculous there's not a better tool out there to quickly plan when the best time for an event would be for a group of friends. Smelk is a quick easy to use tool to help you quickly plan your group's next hang out.
